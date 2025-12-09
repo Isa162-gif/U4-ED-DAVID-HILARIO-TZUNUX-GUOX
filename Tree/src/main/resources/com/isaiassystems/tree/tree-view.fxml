@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.tree.controller.TreeController"
+            prefWidth="800" prefHeight="600">
+
+    <top>
+        <HBox alignment="CENTER" spacing="10" style="-fx-padding: 10;">
+            <TextField fx:id="inputValue" promptText="Enter number" prefWidth="120"/>
+            <Button fx:id="insertButton" text="Insert"/>
+            <Label fx:id="statusLabel" text="Ready" style="-fx-text-fill: darkblue;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <Canvas fx:id="canvas" width="780" height="520" style="-fx-border-color: lightgray;"/>
+    </center>
+</BorderPane>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.amilcarsystems.magictree.controller.TreeController"
+            style="-fx-background-color: linear-gradient(to bottom, #a8edea, #fed6e3);">
+
+    <top>
+        <HBox spacing="10" alignment="CENTER" style="-fx-padding: 15;">
+            <Button fx:id="growButton" text="🌱 Grow Tree" onAction="#onGrow"/>
+            <Button fx:id="resetButton" text="🔄 Reset" onAction="#onReset"/>
+            <TextField fx:id="inputValue" promptText="Enter number or word"/>
+            <Button text="Add Node" onAction="#onAddNode"/>
+        </HBox>
+    </top>
+
+    <center>
+        <Canvas fx:id="canvas" width="1000" height="700"/>
+    </center>
+
+    <bottom>
+        <VBox spacing="5" style="-fx-padding: 10;">
+            <HBox spacing="10" alignment="CENTER">
+                <Button fx:id="btnInOrder" text="InOrder" onAction="#onInOrder"/>
+                <Button fx:id="btnPreOrder" text="PreOrder" onAction="#onPreOrder"/>
+                <Button fx:id="btnPostOrder" text="PostOrder" onAction="#onPostOrder"/>
+            </HBox>
+            <TextArea fx:id="traversalOutput" prefRowCount="3" promptText="Traversal output..."/>
+        </VBox>
+    </bottom>
+</BorderPane>
